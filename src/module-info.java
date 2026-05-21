@@ -1,0 +1,2 @@
+module Centro_Sismico {
+}
